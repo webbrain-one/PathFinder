@@ -23,6 +23,16 @@ enum SolveAlgorithm {
     case Astar
 }
 
+extension SolveAlgorithm {
+    var infoURL: URL {
+        switch self {
+        case .DFS: return URL(string: "https://www.geeksforgeeks.org/depth-first-search-or-dfs-for-a-graph/")!
+        case .BFS: return URL(string: "https://www.geeksforgeeks.org/breadth-first-search-or-bfs-for-a-graph/")!
+        case .Astar: return URL(string: "https://www.geeksforgeeks.org/a-star-search-algorithm/")!
+        }
+    }
+}
+
 class SolveAlgorithms {
  
     static let BACKTRACE_DELAY_MULTIPLIER = 3
